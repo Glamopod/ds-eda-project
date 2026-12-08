@@ -55,15 +55,7 @@ Necesarry HYPOTHESES for the client Larry Sanders
 1. Waterfront houses are more expensive then non-waterfront houses, so affordable waterfront homes have smaller living areas.
 2. The closer a neighborhood is to the city center, the fewer bedrooms the houses have on average.
 3. The closer a house is to the city center, the smaller its lot size and its neighbors' lot sizes are.
-4. Only a small share of homes below the median price meet all of the client's criteria at once.
-
-2. Limited budget: Having not a high Budged
-3. Nice neighborhood: Good condition Houses in Neighboorhood (Expenseive ones)
-4. Isolated: Large lot size
-5. Cenral: less distance or central zipcode codes
-5. Without kids" (Proxy): Havomg Smaller bedroom counts
-6. Buyers: are able to buy ponly from Sellers
-
+4. Houses with Waterviews are more expensive
 
 
 
