@@ -23,7 +23,9 @@ Start with the slides for the results. Read the final notebook for the analysis 
 | File / Folder                                                | Description                                                                                                       |
 | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
 | [**Project Slides (PDF)**](Project_Slides.pdf)               | The 10-minute client presentation: assumptions, hypotheses, insights, the top 3 homes and our recommendations.    |
+| [**Project Slides with Comments (PDF)**](Project_Slides_w_Comments.pdf) | The same presentation with speaker notes / comments on each slide.                                     |
 | [**05 - Final EDA**](05_eda_final.ipynb)                     | **Main notebook:** cleaning, hypothesis tests H1–H4, candidate filter and ranking, map of the top 3 homes.        |
+| [**05 - Final EDA (HTML)**](05_eda_final.html)               | HTML export of the final notebook, viewable in any browser without Python.                                        |
 | [**03 - Fetching the Data**](03_fetching_the_data_eda.ipynb) | Connects to PostgreSQL (schema `eda`, two tables joined) and saves the data to `data/eda.csv`.                    |
 | [**01 - Assignment**](01_assignment.md)                      | The project brief: dataset, tasks, deliverables and the list of clients.                                          |
 | [**02 - Workflow**](02_workflow.md)                          | The recommended EDA workflow we followed.                                                                         |
@@ -37,9 +39,15 @@ Start with the slides for the results. Read the final notebook for the analysis 
 | [**04 - EDA research (Tahsin)**](04_eda_tahsin_research.ipynb)  | Scratch / research notebook. Not part of the final submission.                                                                    |
 | [**04 - EDA (Tim)**](04_eda_tim.ipynb)                          | Tim's working notebook. The final notebook was built from it.                                                                     |
 | [**shore_points_by_water.csv**](shore_points_by_water.csv)      | Shoreline points from OpenStreetMap (every 20 m), tagged by water body. Used only by the shoreline method in Tahsin's notebook.   |
+| [**shore_points_Depricated.csv**](shore_points_Depricated.csv)  | Earlier version of the shoreline points (`x`, `y` only, without water-body tag). Deprecated, kept for reference.                  |
 | [**Project_Slides.key**](Project_Slides.key)                    | Keynote source file of the presentation.                                                                                          |
-| [**Data**](data/)                                               | `eda.csv` (raw export) and `eda_clean.csv` (cleaned output). The folder is tracked, but its data files are kept out of git.     |
+| [**Data**](data/)                                               | `eda.csv` (raw export) and `eda_clean.csv` (cleaned output). The folder is tracked (via `.gitkeep`), but its data files are kept out of git. |
+| [**README.md**](README.md)                                      | The original project template README from the course.                                                                             |
+| [**claude.md**](claude.md)                                      | Placeholder for AI-assistant instructions (currently empty).                                                                      |
+| [**LICENSE**](LICENSE)                                          | License of this repository.                                                                                                       |
 | [**.env.example**](.env.example)                                | Template for the database credentials. Copy it to `.env` and fill in your values.                                                |
+| [**.gitignore**](.gitignore)                                    | Files and folders excluded from git (e.g. `.env`, `.venv/`, data files).                                                          |
+| [**.python-version**](.python-version)                          | Python version used by uv.                                                                                                        |
 | [**pyproject.toml**](pyproject.toml)                            | Project configuration and dependencies.                                                                                           |
 | [**uv.lock**](uv.lock)                                          | Dependency lock file.                                                                                                             |
 
